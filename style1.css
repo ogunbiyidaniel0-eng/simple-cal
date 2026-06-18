@@ -1,0 +1,82 @@
+body{
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     background: linear-gradient(19deg, #e8f3f5, #747a82);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.container1{
+    background: #f29053;
+    border-radius: 25px;
+    width: 100%;
+    text-align: center;
+    padding: 40px 30px;
+    max-width: 400px;
+}
+header{
+    color: #99226b;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+.amount{
+    margin-bottom: 20px;
+    font-weight: 900;
+    color: #5b564c;
+}
+input{
+    width: 90%;
+    padding: 15px;
+    border: 3px dashed #5b564c;
+    border-radius: 10px;
+}
+label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 700;
+    color: #333;
+}
+button{
+    width: 91%;
+    padding: 17px;
+    background:rgb(95, 112, 95);
+    color: beige;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-top: 10px;
+    font-size: larger;
+}
+button:hover{
+    background-color: #a885b7;
+    transform: translateY(2px);
+
+}
+#intBox{
+  margin-top: 25px;
+  background-color: #f9fbe7;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px dashed #cfd5c8;
+}
+#result{
+    color: #09021a;
+    font-size: 18px;
+    margin: 0;
+}
+#totbox{
+    margin-top: 25px;
+    background-color: #f9fbe7;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px dashed #1e8a7a;
+}
+#total{
+    color: #0c0d0c;
+    font-size: 18px;
+    margin: 0;
+}
+input:focus{
+    outline: none;
+    border-color: #bbc9b1;
+}
